@@ -1,0 +1,1 @@
+This project is a full-stack web application designed to provide a seamless user experience with a modern interface and a powerful backend. It focuses on performance, scalability, and clean architecture.
